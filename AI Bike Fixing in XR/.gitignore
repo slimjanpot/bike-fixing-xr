@@ -5,7 +5,7 @@
 
 # --- Gitignore for Unity project ---
 # Unity-generated folders
-Library/
+**/[Ll]ibrary/
 Temp/
 Obj/
 Build/
