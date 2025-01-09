@@ -1,8 +1,0 @@
-# Normalize line endings for text files
-* text=auto
-
-# Explicitly mark binary files
-*.png binary
-*.jpg binary
-*.fbx binary
-*.unity binary

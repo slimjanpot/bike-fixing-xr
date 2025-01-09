@@ -5,14 +5,14 @@
 
 # --- Gitignore for Unity project ---
 # Unity-generated folders
-Library/
-Temp/
-Obj/
-Build/
-Builds/
-Logs/
-MemoryCaptures/
-UserSettings/
+library
+Temp
+Obj
+Build
+Builds
+Logs
+MemoryCaptures
+UserSettings
 
 /AI Bike Fixing in XR/Temp/
 
