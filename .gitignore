@@ -5,6 +5,7 @@
 
 # --- Gitignore for Unity project ---
 # Unity-generated folders
+<<<<<<< HEAD:.gitignore
 library
 Temp
 Obj
