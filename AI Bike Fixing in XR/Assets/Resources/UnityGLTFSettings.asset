@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d9a5969691dba845877d0a52b6d9397, type: 3}
+  m_Name: UnityGLTFSettings
+  m_EditorClassIdentifier: 
+  shaderStrippingSettings:
+    stripPassesFromAllShaders: 0
+    stripPasses: 0
+  ImportPlugins:
+  - {fileID: 2774397838567922116}
+  - {fileID: 3683034083178051154}
+  - {fileID: 7020016852616240146}
+  - {fileID: -2006227184815068213}
+  - {fileID: -3228155705737138931}
+  - {fileID: 2887777314861592131}
+  - {fileID: -1699479058059001573}
+  - {fileID: -9187244158089956970}
+  - {fileID: 7130063149401295229}
+  - {fileID: -78504698452536302}
+  ExportPlugins:
+  - {fileID: -1221991752098590013}
+  - {fileID: -8029724380957160308}
+  - {fileID: -8491445198657554279}
+  - {fileID: 3391227159863145049}
+  - {fileID: -1273767582386027250}
+  - {fileID: 264070659912500205}
+  - {fileID: 3913364113875486454}
+  - {fileID: -4344044001311487376}
+  - {fileID: 2674537167889251502}
+  - {fileID: 3085922951004668923}
+  exportNames: 1
+  exportFullPath: 0
+  requireExtensions: 0
+  useMainCameraVisibility: 1
+  exportDisabledGameObjects: 0
+  tryExportTexturesFromDisk: 0
+  useTextureFileTypeHeuristic: 1
+  defaultJpegQuality: 90
+  exportAnimations: 1
+  bakeAnimationSpeed: 1
+  uniqueAnimationNames: 0
+  bakeSkinnedMeshes: 0
+  blendShapeExportProperties: -1
+  blendShapeExportSparseAccessors: 1
+  exportVertexColors: 1
+  UseCaching: 1
