@@ -6,19 +6,25 @@ EditorUserSettings:
   serializedVersion: 4
   m_ConfigSettings:
     RecentlyUsedSceneGuid-0:
-      value: 540103070656515f0b080e7542210e4442151a7b2a2e24357c2a4465b7e6673c
-      flags: 0
-    RecentlyUsedSceneGuid-1:
-      value: 0101035451075c5e590c0a7247750d44474f1b297c7d7f677a7d4e67e3b46239
-      flags: 0
-    RecentlyUsedSceneGuid-2:
       value: 0604510553565d0d0859097744710a4440154c7e7b2c72362e7f1e31e0b0303a
       flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 540103070656515f0b080e7542210e4442151a7b2a2e24357c2a4465b7e6673c
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 01570c5700030a0f5559092341210f4447154a2f2d7c24362c7f186ae7b2646c
+      flags: 0
     RecentlyUsedSceneGuid-3:
-      value: 5a5757560101590a5d0c0e24427b5d44434e4c7a7b7a23677f2b4565b7b5353a
+      value: 0503075154070a0c540f082149720f44464f1d727b7a24617f7e186bb0b5373e
       flags: 0
     RecentlyUsedSceneGuid-4:
-      value: 01570c5700030a0f5559092341210f4447154a2f2d7c24362c7f186ae7b2646c
+      value: 5a5757560101590a5d0c0e24427b5d44434e4c7a7b7a23677f2b4565b7b5353a
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 50000d020453080e0e565c24427a5944444f1c297d2d76347d7a1b63b6b1636f
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 0101035451075c5e590c0a7247750d44474f1b297c7d7f677a7d4e67e3b46239
       flags: 0
     UnityEditor.ShaderGraph.Blackboard:
       value: 18135939215a0a5004000b0e15254b524c030a3f2964643d120d1230e9e93a3fd6e826abbd2e2d293c4ead313b08042de6030a0afa240c0d020be94c4ba75e435d8715fa32c70d15d11612dacc11fee5d3c5d1fe9ab1b68b908fecb0f9cfddf1eff4e7a1b1eae482f0fcaee2e1928b86d888ed909c968797a7cf
