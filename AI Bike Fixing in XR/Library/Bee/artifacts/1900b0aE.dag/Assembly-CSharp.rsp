@@ -380,6 +380,7 @@
 "Assets/Scripts/Text/LookAtCamera.cs"
 "Assets/Scripts/TireMovement.cs"
 "Assets/Scripts/VisualEffects/VisualEffectManager.cs"
+"Assets/Scripts/WheelMovement/MoveToPosition.cs"
 "Assets/Scripts/WrenchRotation.cs"
 "Assets/Selecting_Video.cs"
 "Assets/StarterAssets/FirstPersonController/Scripts/BasicRigidBodyPush.cs"
