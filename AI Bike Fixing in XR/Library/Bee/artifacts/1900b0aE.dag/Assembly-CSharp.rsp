@@ -419,6 +419,7 @@
 "Assets/Scripts/WheelMovement/MoveToPosition.cs"
 "Assets/Scripts/WrenchRotation.cs"
 "Assets/Selecting_Video.cs"
+"Assets/SimpleSpinner/SimpleSpinner/SimpleSpinner.cs"
 "Assets/StarterAssets/FirstPersonController/Scripts/BasicRigidBodyPush.cs"
 "Assets/StarterAssets/FirstPersonController/Scripts/FirstPersonController.cs"
 "Assets/StarterAssets/InputSystem/StarterAssetsInputs.cs"
