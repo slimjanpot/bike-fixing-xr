@@ -498,7 +498,7 @@ Rigidbody:
     m_Bits: 0
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
-  m_UseGravity: 0
+  m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
   m_Constraints: 0
@@ -536,9 +536,9 @@ MonoBehaviour:
   - actionName: S1GlowingRedScrew
     key: 122
     targetObject: {fileID: 765159087}
-    newMaterial: {fileID: 2100000, guid: 279742bef353c424facb59795a119933, type: 2}
+    newMaterial: {fileID: 0}
     addOutline: 1
-    outlineColor: {r: 0.9811321, g: 0.38137734, b: 0, a: 1}
+    outlineColor: {r: 0.8584906, g: 0, b: 0.061921053, a: 1}
     outlineWidth: 10
     outlineMode: 0
     particleEffect: {fileID: 0}
@@ -547,79 +547,13 @@ MonoBehaviour:
   - actionName: S1GlowingRedTire
     key: 120
     targetObject: {fileID: 1545975880}
-    newMaterial: {fileID: -876546973899608171, guid: c109fab5d2bf5f64598ed69d2c16ceb3, type: 3}
+    newMaterial: {fileID: 2100000, guid: 979aef027a1c86c42a15ce35fce366fa, type: 2}
     addOutline: 0
-    outlineColor: {r: 0.9811321, g: 0.38137734, b: 0, a: 1}
+    outlineColor: {r: 0.98039216, g: 0.026868956, b: 0, a: 1}
     outlineWidth: 10
     outlineMode: 0
     particleEffect: {fileID: 0}
     toggleVisibility: 0
-    scriptToAttach: {fileID: 0}
-  - actionName: ShowIndicatorArrow
-    key: 99
-    targetObject: {fileID: 0}
-    newMaterial: {fileID: 0}
-    addOutline: 0
-    outlineColor: {r: 0.9811321, g: 0.38137734, b: 0, a: 1}
-    outlineWidth: 10
-    outlineMode: 0
-    particleEffect: {fileID: 0}
-    toggleVisibility: 1
-    scriptToAttach: {fileID: 0}
-  - actionName: MovingWrench
-    key: 118
-    targetObject: {fileID: 0}
-    newMaterial: {fileID: 2100000, guid: c2daed96eeb7de847908ac90a10932c3, type: 2}
-    addOutline: 1
-    outlineColor: {r: 0, g: 0.18111897, b: 0.9811321, a: 1}
-    outlineWidth: 10
-    outlineMode: 0
-    particleEffect: {fileID: 0}
-    toggleVisibility: 1
-    scriptToAttach: {fileID: 0}
-  - actionName: ShowWheelReadyToBeRemoved
-    key: 98
-    targetObject: {fileID: 0}
-    newMaterial: {fileID: 2100000, guid: 5e57aaeed34d93c4c8d0685720a380db, type: 2}
-    addOutline: 1
-    outlineColor: {r: 0.5666338, g: 1, b: 0, a: 1}
-    outlineWidth: 6
-    outlineMode: 0
-    particleEffect: {fileID: 0}
-    toggleVisibility: 0
-    scriptToAttach: {fileID: 11500000, guid: 08cb02f9329f5354c94535355fe73dd7, type: 3}
-  - actionName: ShowTextIndicator
-    key: 99
-    targetObject: {fileID: 0}
-    newMaterial: {fileID: 0}
-    addOutline: 0
-    outlineColor: {r: 0, g: 0.10163808, b: 1, a: 1}
-    outlineWidth: 6
-    outlineMode: 0
-    particleEffect: {fileID: 0}
-    toggleVisibility: 1
-    scriptToAttach: {fileID: 0}
-  - actionName: HideWheelOnBike
-    key: 109
-    targetObject: {fileID: 0}
-    newMaterial: {fileID: 0}
-    addOutline: 0
-    outlineColor: {r: 1, g: 0.5450329, b: 0.43867922, a: 1}
-    outlineWidth: 7.04
-    outlineMode: 0
-    particleEffect: {fileID: 0}
-    toggleVisibility: 1
-    scriptToAttach: {fileID: 11500000, guid: dcf8de0da4edbd24e9cc7a4d332358bf, type: 3}
-  - actionName: HideHoloWheel
-    key: 110
-    targetObject: {fileID: 0}
-    newMaterial: {fileID: 0}
-    addOutline: 0
-    outlineColor: {r: 0, g: 0.10163808, b: 1, a: 1}
-    outlineWidth: 6
-    outlineMode: 0
-    particleEffect: {fileID: 0}
-    toggleVisibility: 1
     scriptToAttach: {fileID: 0}
   - actionName: ShowLeak
     key: 99
@@ -632,22 +566,33 @@ MonoBehaviour:
     particleEffect: {fileID: 0}
     toggleVisibility: 1
     scriptToAttach: {fileID: 0}
-  - actionName: DisplayTireOnTable
-    key: 102
-    targetObject: {fileID: 0}
+  - actionName: GlowBandage
+    key: 118
+    targetObject: {fileID: 891618412}
     newMaterial: {fileID: 0}
-    addOutline: 0
+    addOutline: 1
     outlineColor: {r: 0.14582503, g: 1, b: 0, a: 1}
     outlineWidth: 6
     outlineMode: 0
     particleEffect: {fileID: 0}
-    toggleVisibility: 1
+    toggleVisibility: 0
+    scriptToAttach: {fileID: 0}
+  - actionName: GlowSandpaper
+    key: 98
+    targetObject: {fileID: 86821185}
+    newMaterial: {fileID: 0}
+    addOutline: 1
+    outlineColor: {r: 0.14582503, g: 1, b: 0, a: 1}
+    outlineWidth: 6
+    outlineMode: 0
+    particleEffect: {fileID: 0}
+    toggleVisibility: 0
     scriptToAttach: {fileID: 0}
   - actionName: IndicatorDisplay
     key: 113
-    targetObject: {fileID: 0}
+    targetObject: {fileID: 2062691938}
     newMaterial: {fileID: 0}
-    addOutline: 0
+    addOutline: 1
     outlineColor: {r: 0.14582503, g: 1, b: 0, a: 1}
     outlineWidth: 6
     outlineMode: 0
@@ -3829,48 +3774,48 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   audioMappings:
-  - actionName: VoiceLine 1
-    key: 49
-    audioClip: {fileID: 8300000, guid: 6e168c26b170dd74bacea2335da0f5ca, type: 3}
-  - actionName: VoiceLine 2
-    key: 50
-    audioClip: {fileID: 8300000, guid: 9cc1e352da4cab14b9edc13117c0bd14, type: 3}
-  - actionName: VoiceLine 3
-    key: 51
-    audioClip: {fileID: 8300000, guid: 52a656b80b473a1429844fb1bda9d410, type: 3}
-  - actionName: VoiceLine 4
-    key: 52
-    audioClip: {fileID: 8300000, guid: ee5d7a0350ba548428de05678a985677, type: 3}
-  - actionName: VoiceLine 5
-    key: 53
-    audioClip: {fileID: 8300000, guid: 16fabf69616574a448e9df39e0a34dbb, type: 3}
-  - actionName: VoiceLine 6
-    key: 54
-    audioClip: {fileID: 8300000, guid: 9d885864849a242418d2ea55ff30add6, type: 3}
-  - actionName: VoiceLine 7
-    key: 55
-    audioClip: {fileID: 8300000, guid: e89f1a6cc0ccd5444ba79539dbf92f59, type: 3}
-  - actionName: VoiceLine 8
-    key: 56
-    audioClip: {fileID: 8300000, guid: bb6a1f3137b094c4888f841052881b8a, type: 3}
   - actionName: Loading
     key: 113
     audioClip: {fileID: 8300000, guid: 81cc6a40ae4a1974ca527198019e0160, type: 3}
   - actionName: RemoveSound
     key: 119
     audioClip: {fileID: 0}
-  - actionName: VoiceLine9
-    key: 57
+  - actionName: HelpScanning
+    key: 49
+    audioClip: {fileID: 8300000, guid: 6e168c26b170dd74bacea2335da0f5ca, type: 3}
+  - actionName: WantmyAssistance
+    key: 50
+    audioClip: {fileID: 8300000, guid: 9cc1e352da4cab14b9edc13117c0bd14, type: 3}
+  - actionName: GiveOptions
+    key: 51
+    audioClip: {fileID: 8300000, guid: 52a656b80b473a1429844fb1bda9d410, type: 3}
+  - actionName: RemovingScrew
+    key: 52
+    audioClip: {fileID: 8300000, guid: ee5d7a0350ba548428de05678a985677, type: 3}
+  - actionName: SetWheelAsside
+    key: 53
+    audioClip: {fileID: 8300000, guid: 5e2b12eb333bf194fbe2f3a439761baf, type: 3}
+  - actionName: FindHole
+    key: 54
+    audioClip: {fileID: 8300000, guid: bb6a1f3137b094c4888f841052881b8a, type: 3}
+  - actionName: Scratchthehole
+    key: 55
     audioClip: {fileID: 8300000, guid: 54544cfb58e03c046ba4e46f22c1a171, type: 3}
-  - actionName: VoiceLine10
-    key: 257
+  - actionName: ScratchedSurface
+    key: 56
+    audioClip: {fileID: 8300000, guid: 1b532aee52a1c764e98bbbdcb29a0b06, type: 3}
+  - actionName: PatchhasGlue
+    key: 57
     audioClip: {fileID: 8300000, guid: 2a4d7343d4bb3dd4697852ae7f26564f, type: 3}
-  - actionName: VoiceLine11
-    key: 258
-    audioClip: {fileID: 8300000, guid: fa13804e1bf75f044a6f78c9072e54bf, type: 3}
-  - actionName: VoiceLine12
-    key: 259
+  - actionName: BandageApplied
+    key: 48
     audioClip: {fileID: 8300000, guid: 042faf82c070a744882bbe25aefd2bba, type: 3}
+  - actionName: OptionA
+    key: 257
+    audioClip: {fileID: 8300000, guid: 51bb73f79b64c034fbeaf55a8a6bb684, type: 3}
+  - actionName: OptionB
+    key: 258
+    audioClip: {fileID: 8300000, guid: 27e772b3a5f252544bf7fccfbf2957d1, type: 3}
 --- !u!4 &1153249016
 Transform:
   m_ObjectHideFlags: 0
@@ -4497,7 +4442,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1633993034}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
@@ -4706,7 +4651,7 @@ MonoBehaviour:
   targetObject: {fileID: 1633993034}
   grabInteractable: {fileID: 1633993038}
   partToTransform: {fileID: 1633993035}
-  toggleScriptKey: 116
+  toggleScriptKey: 114
   toggleGravityKey: 103
   moveObjectKey: 109
 --- !u!1001 &1731298970
@@ -5256,7 +5201,7 @@ Transform:
   m_GameObject: {fileID: 2062691938}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.725, y: 0.544, z: 1.004}
+  m_LocalPosition: {x: -0.725, y: 0.494, z: 1.004}
   m_LocalScale: {x: 2, y: 2, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:

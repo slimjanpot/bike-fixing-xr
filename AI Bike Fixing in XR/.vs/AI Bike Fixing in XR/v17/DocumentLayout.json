@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Jan\\Desktop\\Group Bike Repair\\bike-fixing-xr\\AI Bike Fixing in XR\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C119BFA4-BB24-285F-2351-A4727A1B92EF}|Assembly-CSharp.csproj|c:\\users\\jan\\desktop\\group bike repair\\bike-fixing-xr\\ai bike fixing in xr\\assets\\screwthecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C119BFA4-BB24-285F-2351-A4727A1B92EF}|Assembly-CSharp.csproj|solutionrelative:assets\\screwthecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C119BFA4-BB24-285F-2351-A4727A1B92EF}|Assembly-CSharp.csproj|c:\\users\\jan\\desktop\\group bike repair\\bike-fixing-xr\\ai bike fixing in xr\\assets\\controllingthewheel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C119BFA4-BB24-285F-2351-A4727A1B92EF}|Assembly-CSharp.csproj|solutionrelative:assets\\controllingthewheel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -19,12 +23,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ScrewTheController.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\Group Bike Repair\\bike-fixing-xr\\AI Bike Fixing in XR\\Assets\\ScrewTheController.cs",
+              "RelativeDocumentMoniker": "Assets\\ScrewTheController.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\Group Bike Repair\\bike-fixing-xr\\AI Bike Fixing in XR\\Assets\\ScrewTheController.cs",
+              "RelativeToolTip": "Assets\\ScrewTheController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwD4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T00:02:47.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "ControllingTheWheel.cs",
               "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\Group Bike Repair\\bike-fixing-xr\\AI Bike Fixing in XR\\Assets\\ControllingTheWheel.cs",
               "RelativeDocumentMoniker": "Assets\\ControllingTheWheel.cs",
               "ToolTip": "C:\\Users\\Jan\\Desktop\\Group Bike Repair\\bike-fixing-xr\\AI Bike Fixing in XR\\Assets\\ControllingTheWheel.cs",
               "RelativeToolTip": "Assets\\ControllingTheWheel.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAgwD4AAABJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-01-15T22:26:33.862Z",
               "EditorCaption": ""
