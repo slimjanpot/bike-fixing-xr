@@ -42,5 +42,9 @@ public class AudioManager : MonoBehaviour
             audioSource.clip = clip;
             audioSource.Play();
         }
+        else
+        {
+            audioSource.Stop(); // Stop the currently playing audio
+        }
     }
 }
